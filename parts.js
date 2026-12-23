@@ -67,6 +67,7 @@ window.PARTS_CONFIG = [
      { name: "M자 뱅", file: "images/bangs/mji.webp" },
      { name: "뿅뿅 인테크", file: "images/bangs/pyon.webp" },
      { name: "러프 풀뱅", file: "images/bangs/rafu.webp" },
+     { name: "폭신폭신 걸리", file: "images/bangs/mofu.webp" },
   ]},
   { id: "back-hair", name: "뒷머리", images: [
      { name: "큐티 트윈테일", file: "images/back-hair/1.webp" },
@@ -483,6 +484,7 @@ window.PARTS_CONFIG = [
      { name: "화이트 스노우 데코", file: "images/hair-deco/67.webp" },
      { name: "컬러풀 도넛 데코", file: "images/hair-deco/66.webp" },
      { name: "엑스자 데코", file: "images/hair-deco/68.webp" },
+     { name: "포츄 정말 좋아 데코", file: "images/hair-deco/69.webp" },
   ]},
   { id: "makeup", name: "메이크업", images: [
      { name: "없음", file: "images/makeup/0.png" },
@@ -541,6 +543,7 @@ window.PARTS_CONFIG = [
      { name: "정열 주얼 레드 메이크업", file: "images/makeup/53.webp" },
      { name: "희망 주얼 퍼플 메이크업", file: "images/makeup/54.webp" },
      { name: "포츄 반짝반짝 메이크", file: "images/makeup/55.webp" },
+     { name: "트윈 스타 블루", file: "images/makeup/57.webp" },
   ]},
   { id: "one-point", name: "원포인트", images: [
      { name: "없음", file: "images/one-point/0.png" },
